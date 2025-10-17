@@ -1,0 +1,15 @@
+{
+  "foods": [
+    { "name": "Paneer Butter Masala", "calories": 300, "protein": 12, "carbs": 20, "fat": 18 },
+    { "name": "Aloo Gobi", "calories": 150, "protein": 4, "carbs": 15, "fat": 8 },
+    { "name": "Chole Masala", "calories": 200, "protein": 10, "carbs": 25, "fat": 6 },
+    { "name": "Dal Tadka", "calories": 180, "protein": 9, "carbs": 22, "fat": 5 },
+    { "name": "Roti (Whole Wheat)", "calories": 100, "protein": 3, "carbs": 20, "fat": 1 },
+    { "name": "Jeera Rice", "calories": 210, "protein": 4, "carbs": 45, "fat": 4 },
+    { "name": "Idli", "calories": 70, "protein": 2, "carbs": 15, "fat": 0.5 },
+    { "name": "Sambar", "calories": 120, "protein": 5, "carbs": 18, "fat": 3 },
+    { "name": "Masala Dosa", "calories": 250, "protein": 6, "carbs": 40, "fat": 8 },
+    { "name": "Upma", "calories": 180, "protein": 5, "carbs": 30, "fat": 4 }
+  ]
+  
+}
